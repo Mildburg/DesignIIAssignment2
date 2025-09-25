@@ -22,7 +22,7 @@ public class Werewolf extends HorrorCharacter implements Transformable {
 
     /**
      * Getter for the transformation boolean.
-     * @return
+     * @return - returns the value of the transform variable.
      */
     public boolean getTransformed() {
         return transformed;

@@ -59,10 +59,19 @@ public class Vampire extends HorrorCharacter implements Transformable{
         }
 
     }
+
+    /**
+     * Getter for Transform variable.
+     * @return - returns the value of the transform boolean.
+     */
     public boolean getTransformed() {
         return transformed;
     }
 
+    /**
+     * Setter for Transform variable.
+     * @param transformed - receives a boolean value, then assigns the value to the transformed variable.
+     */
     public void setTransformed(boolean transformed) {
         this.transformed = transformed;
     }

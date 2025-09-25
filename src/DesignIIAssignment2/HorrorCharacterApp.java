@@ -7,6 +7,7 @@ import java.util.Random;
 
 /**
  * Application for the HorrorCharacters. Shows polymorphism through inheritance and interfaces.
+ * @author - Alex Gessner
  */
 
 public class HorrorCharacterApp {

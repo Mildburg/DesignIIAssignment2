@@ -27,7 +27,7 @@ public abstract class HorrorCharacter {
 
     /**
      * Getter for the vulnerabilities array.
-     * @return
+     * @return - returns the Vulnerabilities array.
      */
     public ArrayList<Vulnerability> getVulnerabilities() {
         return vulnerabilities;
@@ -35,7 +35,7 @@ public abstract class HorrorCharacter {
 
     /**
      * Getter for the name of the character.
-     * @return
+     * @return - returns the name String.
      */
     public String getName() {
         return name;
@@ -52,7 +52,7 @@ public abstract class HorrorCharacter {
 
     /**
      * Getter for the health.
-     * @return
+     * @return - returns the health integer.
      */
     public int getHealth() {
         return health;
